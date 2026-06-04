@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="خرابدار، بازاڕی پیشەیی موڵک بۆ کڕین، فرۆشتن و کرێدان لە عێراق." />
+    <title>خرابدار | Kharabdar Real Estate</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="خرابدار">
+          <img src="./assets/logo.svg" alt="خرابدار" />
+        </a>
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#properties" data-i18n="navProperties">موڵکەکان</a>
+          <a href="#agents" data-i18n="navAgents">بریکارەکان</a>
+          <a href="#sell" data-i18n="navSell">فرۆشتن</a>
+          <a href="#contact" data-i18n="navContact">پەیوەندی</a>
+        </div>
+        <div class="nav-actions">
+          <div class="language-switcher" aria-label="Language switcher">
+            <button class="lang-btn active" data-lang="ku">کوردی</button>
+            <button class="lang-btn" data-lang="ar">عربي</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <a class="ghost-btn" href="#sell" data-i18n="listProperty">تۆمارکردنی موڵک</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-media" role="img" aria-label="Premium real estate in Iraq"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="eyebrow">kharabdar.com</p>
+          <h1 data-i18n="heroTitle">باشترین شوێن بۆ کڕین، فرۆشتن و کرێدانی موڵک</h1>
+          <p class="hero-copy" data-i18n="heroSubtitle">هەزاران خانوو، زەوی و موڵکی بازرگانی لەسەرانسەری عێراق لە خرابدار بدۆزەرەوە.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#search" data-i18n="searchProperties">گەڕان بۆ موڵک</a>
+            <a class="secondary-btn" href="#sell" data-i18n="registerProperty">تۆمارکردنی موڵک</a>
+          </div>
+          <form class="search-panel" id="search">
+            <div class="search-tabs" role="tablist" aria-label="Property purpose">
+              <button type="button" class="tab active" data-i18n="buy">کڕین</button>
+              <button type="button" class="tab" data-i18n="rent">کرێ</button>
+              <button type="button" class="tab" data-i18n="land">زەوی</button>
+              <button type="button" class="tab" data-i18n="commercial">بازرگانی</button>
+            </div>
+            <div class="search-fields">
+              <label>
+                <span data-i18n="city">شار</span>
+                <select>
+                  <option>سلێمانی</option>
+                  <option>هەولێر</option>
+                  <option>دهۆک</option>
+                  <option>کەرکووک</option>
+                  <option>بەغدا</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="propertyType">جۆری موڵک</span>
+                <select>
+                  <option data-i18n="house">خانوو</option>
+                  <option data-i18n="apartment">شوقە</option>
+                  <option data-i18n="landPlot">زەوی</option>
+                  <option data-i18n="office">ئۆفیس</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="budget">بودجە</span>
+                <select>
+                  <option>$50k - $100k</option>
+                  <option>$100k - $250k</option>
+                  <option>$250k - $500k</option>
+                  <option>$500k+</option>
+                </select>
+              </label>
+              <button class="search-btn" type="submit" data-i18n="search">گەڕان</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Market coverage">
+        <div><strong>12K+</strong><span data-i18n="listedHomes">موڵکی تۆمارکراو</span></div>
+        <div><strong>420+</strong><span data-i18n="agents">بریکاری پشتڕاستکراو</span></div>
+        <div><strong>7</strong><span data-i18n="cities">شار و ناوچە</span></div>
+        <div><strong>24/7</strong><span data-i18n="directContact">پەیوەندی ڕاستەوخۆ</span></div>
+      </section>
+
+      <section class="section-shell" id="properties">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="featured">موڵکی تایبەت</p>
+          <h2 data-i18n="featuredTitle">هەڵبژاردەی ئەم هەفتەیە</h2>
+          <a href="#" data-i18n="viewAll">هەمووی ببینە</a>
+        </div>
+        <div class="property-grid">
+          <article class="property-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Modern villa" />
+            <div class="property-body">
+              <div class="badge-row"><span data-i18n="forSale">بۆ فرۆشتن</span><strong>$285,000</strong></div>
+              <h3 data-i18n="villaTitle">ڤێلای مۆدێرن لە سلێمانی</h3>
+              <p data-i18n="villaMeta">٤ ژوور، ٣ گەرماو، ٣٢٠ م٢</p>
+            </div>
+          </article>
+          <article class="property-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Apartment interior" />
+            <div class="property-body">
+              <div class="badge-row"><span data-i18n="forRent">بۆ کرێ</span><strong>$950/mo</strong></div>
+              <h3 data-i18n="apartmentTitle">شوقەی ڕووناک لە هەولێر</h3>
+              <p data-i18n="apartmentMeta">٣ ژوور، ٢ گەرماو، ناوچەی ئیتالی ١</p>
+            </div>
+          </article>
+          <article class="property-card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Land plot" />
+            <div class="property-body">
+              <div class="badge-row"><span data-i18n="landBadge">زەوی</span><strong>$140,000</strong></div>
+              <h3 data-i18n="landTitle">زەوی نیشتەجێبوون لە دهۆک</h3>
+              <p data-i18n="landMeta">٥٠٠ م٢، نزیک ڕێگای سەرەکی</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="service-band" id="sell">
+        <div class="service-copy">
+          <p class="eyebrow" data-i18n="owners">بۆ خاوەن موڵک</p>
+          <h2 data-i18n="sellTitle">موڵکەکەت بە شێوەیەکی پیشەیی بنووسە</h2>
+          <p data-i18n="sellCopy">وێنە، نرخ، ناوچە و زانیاری پەیوەندی زیاد بکە و ڕاستەوخۆ لەگەڵ کڕیار یان کرێگر گفتوگۆ بکە.</p>
+        </div>
+        <div class="steps">
+          <div><span>01</span><strong data-i18n="stepOne">زانیاری موڵک</strong></div>
+          <div><span>02</span><strong data-i18n="stepTwo">پشتڕاستکردنەوە</strong></div>
+          <div><span>03</span><strong data-i18n="stepThree">پەیوەندی کڕیار</strong></div>
+        </div>
+      </section>
+
+      <section class="section-shell" id="agents">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="agentsEyebrow">بریکارەکان</p>
+          <h2 data-i18n="agentsTitle">لەگەڵ شارەزایانی موڵک پەیوەندیدا بە</h2>
+        </div>
+        <div class="agent-grid">
+          <article class="agent-card">
+            <div class="agent-avatar">س</div>
+            <h3 data-i18n="agentOne">سۆران عەلی</h3>
+            <p data-i18n="agentOneMeta">سلێمانی | خانوو و زەوی</p>
+            <a href="tel:+9647700000000" data-i18n="callAgent">پەیوەندی بکە</a>
+          </article>
+          <article class="agent-card">
+            <div class="agent-avatar">ه</div>
+            <h3 data-i18n="agentTwo">هەژار کەریم</h3>
+            <p data-i18n="agentTwoMeta">هەولێر | موڵکی بازرگانی</p>
+            <a href="tel:+9647500000000" data-i18n="callAgent">پەیوەندی بکە</a>
+          </article>
+          <article class="agent-card">
+            <div class="agent-avatar">ر</div>
+            <h3 data-i18n="agentThree">ڕێزان محەمەد</h3>
+            <p data-i18n="agentThreeMeta">بەغدا | کرێ و فرۆشتن</p>
+            <a href="tel:+9647800000000" data-i18n="callAgent">پەیوەندی بکە</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div>
+        <img src="./assets/logo.svg" alt="خرابدار" />
+        <p data-i18n="footerCopy">بازاڕی متمانەپێکراوی موڵک بۆ عێراق و هەرێمی کوردستان.</p>
+      </div>
+      <div>
+        <strong>kharabdar.com</strong>
+        <a href="mailto:hello@kharabdar.com">hello@kharabdar.com</a>
+      </div>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
